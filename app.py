@@ -23,9 +23,7 @@ client = genai.Client(api_key=api_key)
 # Helper function to get dataset path
 def get_dataset_path():
     current_dir = os.path.dirname(os.path.abspath(__file__))
-    csv_path = os.path.join(
-        current_dir, "..", "..", "..", "data", "customer_reviews.csv"
-    )
+    csv_path = os.path.join(current_dir, "customer_reviews.csv")
     return csv_path
 
 
